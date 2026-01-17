@@ -1,0 +1,57 @@
+.logo:hover {
+    cursor: pointer;
+}
+
+.home:hover {
+    scale: 1.1;
+    transition: scale 0.1s linear;
+    cursor: pointer;
+}
+
+.two div:hover {
+    color: white;
+    scale: 1.1;
+    transition: scale 0.1s linear;
+    cursor: pointer;
+}
+
+.nav button:hover {
+    scale: 1.05;
+    background-color: #cacaca;
+    transition: scale 0.1s linear;
+    cursor: pointer;
+}
+
+.song:hover {
+    cursor: pointer;
+    background-color: rgb(55, 55, 55);
+    transition: background-color 0.1s linear;
+}
+
+.footer div:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.card:hover {
+    cursor: pointer;
+    background-color: rgb(55, 55, 55);
+    transition: background-color 0.1s linear;
+}
+
+.prev,
+.play,
+.next:hover {
+    cursor: pointer;
+}
+
+.bottom:hover {
+    cursor: pointer;
+}
+
+.bottom button:hover {
+    scale: 1.05;
+    background-color: #cacaca;
+    transition: scale 0.1s linear;
+    cursor: pointer;
+}

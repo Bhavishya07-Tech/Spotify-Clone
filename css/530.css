@@ -1,0 +1,55 @@
+@media screen and (max-width: 530px) {
+
+    /* Hide Premium, Support, Download sections and bar */
+    .two div:nth-child(1),
+    .two div:nth-child(2),
+    .two div:nth-child(3),
+    .two .bar {
+        display: none;
+    }
+
+    /* Increase library height and song list */
+    .left {
+        height: 30vh;
+    }
+
+    .list {
+        max-height: calc(30vh - 70px);
+    }
+
+    /* Optimize playbar for small screens */
+    .playbar {
+        width: 96%;
+    }
+
+    .playbar-content {
+        padding: 0 5px;
+    }
+
+    .playbar-content .name {
+        max-width: 20%;
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    .time {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    .controls {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .prev,
+    .play,
+    .next {
+        height: 32px;
+        padding: 8px 0;
+    }
+
+    .seekbar-container {
+        padding: 8px 15px;
+    }
+}

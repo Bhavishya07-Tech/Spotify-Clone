@@ -1,0 +1,22 @@
+.list::-webkit-scrollbar,
+.playlists::-webkit-scrollbar {
+    width: 8px;
+}
+
+.list::-webkit-scrollbar-track,
+.playlists::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+}
+
+.list::-webkit-scrollbar-thumb,
+.playlists::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, rgb(184, 40, 162), rgb(30, 144, 255));
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.list::-webkit-scrollbar-thumb:hover,
+.playlists::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(to bottom, rgb(200, 60, 180), rgb(50, 164, 255));
+}

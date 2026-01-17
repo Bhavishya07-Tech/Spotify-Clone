@@ -1,0 +1,89 @@
+@media screen and (max-width: 820px) {
+    .logo {
+        height: 45px;
+    }
+
+    .home {
+        height: 25px;
+    }
+
+    .two {
+        font-size: 14px;
+        gap: 8px;
+    }
+
+    .bar {
+        scale: 2;
+        margin: 0 8px;
+    }
+
+    .nav button {
+        font-size: 14px;
+        padding: 10px 22px;
+        margin: 10px 12px;
+    }
+
+    .left {
+        height: 75vh;
+        padding: 10px;
+    }
+
+    .lib {
+        padding-bottom: 10px;
+    }
+
+    .song img {
+        height: 34px;
+    }
+
+    .song div {
+        font-size: 0.8em;
+        padding-right: 10px;
+    }
+
+    .footer {
+        gap: 10px;
+        padding: 10px 8px;
+    }
+
+    .right {
+        height: 75vh;
+        padding: 10px;
+    }
+
+    .heading {
+        font-size: 1.3em;
+        margin-bottom: 10px;
+    }
+
+    .playlists {
+        max-height: 56vh;
+        gap: 0px;
+    }
+
+    .controls {
+        left: 38%;
+    }
+
+    .name,
+    .time {
+        font-size: 13px;
+    }
+
+    .prev,
+    .play,
+    .next {
+        padding: 12px 0;
+        height: 40px;
+    }
+
+    .bottom div div:last-child {
+        font-size: 14px;
+    }
+
+    .bottom button {
+        font-size: 14px;
+        padding: 8px 45px;
+        margin: 15px 28px;
+    }
+}

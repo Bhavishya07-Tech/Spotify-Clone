@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    font-family: Montserrat;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.one {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    filter: invert(1);
+    height: 55px;
+    margin: 10px 20px;
+}
+
+.home {
+    filter: invert(1);
+    height: 30px;
+}
+
+.two {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.bar {
+    color: white;
+    scale: 2.5;
+    margin: 0 20px;
+}
+
+.nav button {
+    outline: none;
+    border: none;
+    font-weight: bolder;
+    font-size: 16px;
+    padding: 14px 35px;
+    margin: 10px 20px;
+    border-radius: 100px;
+}
+
+.main {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.left {
+    background-color: rgb(26, 26, 26);
+    border-radius: 15px;
+    width: 25vw;
+    height: 71vh;
+    position: relative;
+    padding: 20px;
+}
+
+.lib {
+    padding-bottom: 20px;
+}
+
+.list {
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.song {
+    margin: 10px 0px 10px -16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.song img {
+    padding: 0 10px;
+    height: 60px;
+}
+
+.song .info {
+    text-align: right;
+}
+
+.song div {
+    max-width: 17vw;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.9em;
+    padding-right: 20px;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 11px;
+    position: absolute;
+    padding: 20px;
+    bottom: 0;
+}
+
+.right {
+    position: relative;
+    background-color: rgb(26, 26, 26);
+    border-radius: 15px;
+    width: 75vw;
+    height: 71vh;
+    padding: 20px;
+}
+
+.heading {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.playlists {
+    max-height: 48vh;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    overflow-y: auto;
+}
+
+.card {
+    border-radius: 20px;
+}
+
+.card img {
+    margin: 15px;
+    border-radius: 20px;
+    height: 220px;
+}
+
+.card div {
+    font-size: 1.1em;
+}
+
+.playbar {
+    border-radius: 10px;
+    position: absolute;
+    bottom: 10px;
+    justify-self: center;
+    width: 96%;
+    background-color: black;
+}
+
+.playbar-content {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controls {
+    position: absolute;
+    top: -6px;
+    left: 43%;
+}
+
+.playbar-content .name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 30%;
+}
+
+.name,
+.time {
+    padding: 14px;
+    font-size: 14px;
+}
+
+.prev,
+.play,
+.next {
+    padding: 8px 0;
+    height: 50px;
+}
+
+.bottom {
+    align-items: center;
+    background: linear-gradient(to right, rgb(184, 40, 162), rgb(30, 144, 255));
+    border-radius: 15px;
+    margin: 0px 10px 10px 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom div div:first-child {
+    font-size: 14px;
+    padding: 2px 20px;
+}
+
+.bottom div div:last-child {
+    font-size: 16px;
+    padding: 5px 20px;
+}
+
+.bottom button {
+    outline: none;
+    border: none;
+    font-weight: bolder;
+    font-size: 16px;
+    padding: 13px 35px;
+    margin: 10px 20px;
+    border-radius: 100px;
+}

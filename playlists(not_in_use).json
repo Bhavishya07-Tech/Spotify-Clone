@@ -1,0 +1,52 @@
+{
+    "playlists": [
+        {
+            "name": "Abhijeet B",
+            "cover": "songs/Abhijeet B/cover.jpg",
+            "songs": [
+                "Baadshah o Baadshah",
+                "Ole Ole"
+            ]
+        },
+        {
+            "name": "Kishore Kumar",
+            "cover": "songs/Kishore Kumar/cover.jpg",
+            "songs": [
+                "Neele Neele Ambar Par",
+                "Zindagi Ek Safar"
+            ]
+        },
+        {
+            "name": "Kumar Sanu",
+            "cover": "songs/Kumar Sanu/cover.jpg",
+            "songs": [
+                "Chura Ke Dil Mera",
+                "Tujhe Dekha To"
+            ]
+        },
+        {
+            "name": "SP Balasubrahmanyam",
+            "cover": "songs/SP Balasubrahmanyam/cover.jpg",
+            "songs": [
+                "Mere Rang Mein Rangne Wali",
+                "Pehla Pehla Pyar Hai"
+            ]
+        },
+        {
+            "name": "Udit Narayan",
+            "cover": "songs/Udit Narayan/cover.jpg",
+            "songs": [
+                "Main Yahaan Hoon",
+                "Mehndi Laga Ke Rakhna"
+            ]
+        },
+        {
+            "name": "Vinod Rathod",
+            "cover": "songs/Vinod Rathod/cover.jpg",
+            "songs": [
+                "Ae Mere Humsafar",
+                "Koi Na Koi H Chaheye"
+            ]
+        }
+    ]
+}
